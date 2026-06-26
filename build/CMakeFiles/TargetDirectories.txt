@@ -1,0 +1,4 @@
+C:/msys64/home/speak/upi-mesh-cpp/build/CMakeFiles/upi_mesh.dir
+C:/msys64/home/speak/upi-mesh-cpp/build/CMakeFiles/upi_mesh_test.dir
+C:/msys64/home/speak/upi-mesh-cpp/build/CMakeFiles/edit_cache.dir
+C:/msys64/home/speak/upi-mesh-cpp/build/CMakeFiles/rebuild_cache.dir

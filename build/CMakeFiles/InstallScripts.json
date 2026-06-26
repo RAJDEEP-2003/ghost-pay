@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/msys64/home/speak/upi-mesh-cpp/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
